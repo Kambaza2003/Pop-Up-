@@ -29,7 +29,7 @@
     height: 300px;
     padding: 0 30px 30px;
     background-color: #fff;
-    border-radius: 6px;
+    border-radius: 30px;
     text-align: center;
     color: #333;
     position: absolute;
@@ -38,7 +38,7 @@
     justify-content: center;
     flex-direction: column;
     visibility: hidden;
-    transition: transform 0.3s, top 0.3s ease;
+    transition: transform 0.5s, top 0.5s ease;
 }
 .open-pop-up{
     visibility: visible;
